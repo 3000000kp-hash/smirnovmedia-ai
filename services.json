@@ -1,0 +1,34 @@
+{
+  "company": {
+    "name": "Смирнов Медиа",
+    "legal": "Смирнов Артур Викторович, самозанятый (НПД)",
+    "inn": "773379738614",
+    "phone": "+7 985 260-59-96",
+    "email": "3000000kp@gmail.com",
+    "site": "https://www.smirnovmedia.ru",
+    "currency": "RUB",
+    "order": "https://www.smirnovmedia.ru/chat"
+  },
+  "services": [
+    {"id": "proverka-nomera", "name": "Проверка номера и подписок", "price": 2900, "unit": "раз", "for": "человек"},
+    {"id": "proverka-semya", "name": "Проверка для семьи", "price": 9900, "unit": "раз", "for": "семья"},
+    {"id": "podpiska", "name": "Подписка на защиту", "price": 490, "unit": "месяц", "for": "человек"},
+    {"id": "golosovoy-agent", "name": "Голосовой агент для компании", "price": 29000, "unit": "проект", "for": "компания", "note": "от"},
+    {"id": "zabota", "name": "Забота о клиенте", "price": 4900, "unit": "месяц", "for": "компания"},
+    {"id": "god", "name": "Годовая программа", "price": 99000, "unit": "год", "for": "человек"},
+    {"id": "vip-podarok", "name": "ВИП-подарок с сопровождением", "price": 149000, "unit": "раз", "for": "человек"},
+    {"id": "obuchenie-shkola", "name": "Обучение: школа", "price": 990, "unit": "месяц", "for": "ученик"},
+    {"id": "obuchenie-ekzameny", "name": "Обучение: экзамены", "price": 1990, "unit": "месяц", "for": "ученик"},
+    {"id": "obuchenie-yazyki", "name": "Обучение: языки", "price": 1490, "unit": "месяц", "for": "ученик"},
+    {"id": "obuchenie-vuz", "name": "Обучение: вуз", "price": 2490, "unit": "месяц", "for": "студент"},
+    {"id": "obuchenie-vse", "name": "Обучение: всё вместе", "price": 3900, "unit": "месяц", "for": "ученик"},
+    {"id": "trening-ii", "name": "Тренинг по ИИ, два вечера", "price": 4900, "unit": "человек", "for": "группа до 10"},
+    {"id": "podlinnik", "name": "Подлинник: коды на документы", "price": 49000, "unit": "настройка", "for": "компания", "note": "первая тысяча кодов"},
+    {"id": "podlinnik-code", "name": "Подлинник: код сверх тысячи", "price": 3, "unit": "код", "for": "компания"}
+  ],
+  "rules": [
+    "не обещаем лечение, диагнозы и доход",
+    "цены меняет только владелец",
+    "данные клиентов не продаём"
+  ]
+}
